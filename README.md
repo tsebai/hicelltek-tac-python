@@ -1,5 +1,8 @@
 # hicelltek-tac · Python Client for the HiCellTek IMEI & TAC Intelligence API
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24796697.svg)](https://doi.org/10.5281/zenodo.24796697)
+
+
 Zero-dependency, typed Python client for the **[HiCellTek IMEI & TAC Intelligence REST API](https://hicelltek.com/en/imei-api/)** (`https://imei.hicelltek.com/api`).
 
 Built for **MVNOs, Travel eSIM platforms, Mobile Network Operators, M2M/IoT fleet operators, MDM tools, and B2B device marketplaces**.
